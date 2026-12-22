@@ -74,3 +74,31 @@ go test -v -run TestName ./internal/...
 - When writing tests, use github.com/stretchr/testify's assert and require packages, to make test conditions more readable. Don't add descriptions to the assertions unless they would add meaningful context over what the default failure message would be).
 - Regularly check your work with the linter and LSP to ensure it follows conventions, and run tests as needed to ensure they pass.
 - Consider opportunities to refactor large methods into smaller pieces, and spot opportunities where it's worth extracting functionality into a new type. But do not go overboard with this.
+
+<!-- gortex:communities:start -->
+## Community Skills
+
+| Area | Description | Explore |
+|------|-------------|---------|
+| Docker 11 Dirs Github Com Stretchr Testify Req | 819 symbols | `analyze(operation:"communities", id:"community-9")` |
+| Docker 11 Dirs Errorf | 816 symbols | `analyze(operation:"communities", id:"community-125")` |
+| Ui 7 Dirs Github Com Stretchr Testify Ass | 590 symbols | `analyze(operation:"communities", id:"community-40")` |
+| Ui 2 Dirs View Scraper | 456 symbols | `analyze(operation:"communities", id:"community-49")` |
+| Ui 2 Dirs Focused | 429 symbols | `analyze(operation:"communities", id:"community-84")` |
+| Ui Updateinstall | 271 symbols | `analyze(operation:"communities", id:"community-69")` |
+| Ui 2 Dirs Withhelp | 245 symbols | `analyze(operation:"communities", id:"community-87")` |
+| Ui 7 Dirs String | 193 symbols | `analyze(operation:"communities", id:"community-70")` |
+| Fsutil 5 Dirs | 184 symbols | `analyze(operation:"communities", id:"community-131")` |
+| Ui 3 Dirs Rendercontent | 164 symbols | `analyze(operation:"communities", id:"community-53")` |
+| Ui 4 Dirs Int | 160 symbols | `analyze(operation:"communities", id:"community-74")` |
+| Metrics 2 Dirs | 155 symbols | `analyze(operation:"communities", id:"community-38")` |
+| Docker 4 Dirs Scrape | 149 symbols | `analyze(operation:"communities", id:"community-35")` |
+| Ui Keypressmsg | 146 symbols | `analyze(operation:"communities", id:"community-52")` |
+| Command 1 Dirs Newrootcommand | 142 symbols | `analyze(operation:"communities", id:"community-7")` |
+| Ui 5 Dirs | 137 symbols | `analyze(operation:"communities", id:"community-45")` |
+| Docker 4 Dirs Uint64 | 130 symbols | `analyze(operation:"communities", id:"community-25")` |
+| Mouse | 113 symbols | `analyze(operation:"communities", id:"community-41")` |
+| Ui 4 Dirs Len | 109 symbols | `analyze(operation:"communities", id:"community-46")` |
+| Docker 1 Dirs Applicationsettings | 108 symbols | `analyze(operation:"communities", id:"community-15")` |
+
+<!-- gortex:communities:end -->
